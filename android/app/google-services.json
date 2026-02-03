@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "448292105054",
+    "project_id": "watch-hub-2e118",
+    "storage_bucket": "watch-hub-2e118.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448292105054:android:48e35e1acbca614b15bdcf",
+        "android_client_info": {
+          "package_name": "com.example.watch_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkcw4QAjE4A3QFjcGQPpsAoCp5fh7c5Og"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
